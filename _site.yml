@@ -1,8 +1,12 @@
 name: "EsmeLillywhite"
+
 navbar:
   title: "Esme Lillywhite"
   type: inverse
   right:
     - text: "Home"
       href: index.html
+    - text: "CV"
+      href: CV.pdf
+
 output_dir: "docs"

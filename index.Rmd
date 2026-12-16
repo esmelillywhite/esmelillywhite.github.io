@@ -13,17 +13,33 @@ output: html_document
   margin-right: 10px; 
 }
 
+ul ul {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+ul ul li {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+li > p {
+  margin-bottom: 0;
+}
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
 </style>
 
 <div class="row" style="padding: 30px;">
 <div class="col-sm-4">
 
 
-## Esme Lillywhite
+## Dr Esme Lillywhite
 
 <br>
 
-Doctoral candidate at the Inspiring Children's Futures Doctoral Research Centre, University of Strathclyde. Research and Policy Officer at The Sutton Trust.
+Researcher and policy analyst, based in Oslo.
 
 <br>
 
@@ -32,13 +48,13 @@ Doctoral candidate at the Inspiring Children's Futures Doctoral Research Centre,
 
 <br>
 
-[esme.lillywhite@strath.ac.uk](mailto:esme.lillywhite@strath.ac.uk)
+[esme.lillywhite@outlook.com](mailto:esme.lillywhite@outlook.com)
 
 [Google Scholar Site](https://scholar.google.com/citations?user=f9-QTNkAAAAJ&hl=en)
 
 <br>
 
-[Inspiring Children's Futures Institute](https://inspiringchildrensfutures.org/)
+[<i class="fa fa-linkedin-square"></i> LinkedIn](https://www.linkedin.com/in/esme-lillywhite)
 
 
 
@@ -51,29 +67,37 @@ Doctoral candidate at the Inspiring Children's Futures Doctoral Research Centre,
 
 <br> 
 
-##### Current Research <br>
-
-* My current doctoral research focuses on the role of education in social mobility in the UK. Using data from the British Household Panel Survey, I am estimating intergenerational income mobility in the UK, seeing to what extent educational attainment plays a mediating and moderating role. 
-* Ongoing projects at The Sutton Trust.
-
 ##### Education & Social Mobility <br>
 
-* Lillywhite, E. [Understanding social mobility](https://www.suttontrust.com/news-opinion/all-news-opinion/understanding-social-mobility/), The Sutton Trust, 2025.
+* Lillywhite, E., Latham, K., Cullinane, C. & Ogundamisi, T. [Crossing Paths: How gender, ethnicity and place shape opportunity](https://www.suttontrust.com/our-research/crossing-paths/), The Sutton Trust, 2026
+  * Addressing attainment gaps – One size does not fit all (Op-ed)
+  * Five insights from our white working-class opportunity index (Opinion piece)
+  * Interactive data + map
+  * Featured in the Telegraph
+  
+* Montacute, R., Holt-White, E., Latham, K., Cullinane, C., Lillywhite, E., Bertram, T., Pascal & C., Cole-Albäck [Room to Grow: School-based nurseries and the disadvantage gap](https://www.suttontrust.com/our-research/room-to-grow/), The Sutton Trust, 2026.
 
+* Latham, K., Lillywhite, E. [The Good Life?: The Relationship between social mobility and happiness](https://www.suttontrust.com/our-research/the-good-life/), The Sutton Trust, 2026.
+  * Featured in the Economist and the Guardian
+  
 * The Sutton Trust. [What is Social Mobility? Redefining Opportunity in Britain](https://www.suttontrust.com/our-research/what-is-social-mobility/), 2025.
+  * Understanding Social Mobility (Opinion piece)
+  * New evidence on international inequality of opportunity (Opinion piece)
 
 * Elliot Major, L., Eyles, A., Lillywhite, E. & Machin, S. [A generation at risk: Rebalancing education in the post-pandemic era](https://www.nuffieldfoundation.org/wp-content/uploads/2022/02/A-generation-at-risk-rebalancing-education-in-the-post-pandemic-era.pdf), Nuffield Foundation, 2024
-
-* Eyles, A., Lillywhite, E. & Elliot Major, L. [The Rising Tide of School Absences in the Post-pandemic Era](https://blogs.lse.ac.uk/politicsandpolicy/the-rising-tide-of-school-absences-in-the-post-pandemic-era/), British Politics and Policy at LSE, 2023
+  * The Rising Tide of School Absences in the Post-pandemic era (Op-ed)
 
 * Lillywhite, E. [Shaping Social Mobility: Education & Employment- Conference Briefing](https://www.cumberlandlodge.ac.uk/read-watch-listen/shaping-social-mobility-education-employment-conference-briefing), Cumberland Lodge, 2022
-
 
 * Klein, M., Sosu, E. & Lillywhite, E., [School Absenteeism and Educational Attainment- Evidence from the Scottish Longitudinal Study](https://strathprints.strath.ac.uk/80713/), University of Strathclyde, 2022.
 
 ##### Comparative Politics
 
-* Carnes, N., Ferrer, J., Golden, M., Lillywhite, E., Lupu N., Nazrullaeva, E., [The Global Legislators Database: The Personal Backgrounds of National Legislators in the World's Democracies](https://www.cambridge.org/core/journals/british-journal-of-political-science/article/global-legislators-database-characteristics-of-national-legislators-in-the-worlds-democracies/0ED2D5A1E7B1673ADB124E14E8F1DA7D), Cambridge University Press 2025. 
+* Carnes, N., Ferrer, J., Golden, M., Lillywhite, E., Lupu N., Nazrullaeva, E., [The Global Legislators Database: The Personal Backgrounds of National Legislators in the World's Democracies](https://www.cambridge.org/core/journals/british-journal-of-political-science/article/global-legislators-database-characteristics-of-national-legislators-in-the-worlds-democracies/0ED2D5A1E7B1673ADB124E14E8F1DA7D), Cambridge University Press 2025.
+  * Featured in the Economist
+  * APSA CP Lijphart/Przeworski/Verba Best Dataset Award, 2025
+  
+  
 
 </a>
 
